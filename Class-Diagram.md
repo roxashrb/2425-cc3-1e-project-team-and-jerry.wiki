@@ -26,7 +26,7 @@ classDiagram
     }
 
     class FileHelper {
-        <<<interface>>>
+        <<interface>>
         +saveToFile()
         +loadFromFile()
     }
