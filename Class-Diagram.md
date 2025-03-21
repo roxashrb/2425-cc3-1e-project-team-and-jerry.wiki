@@ -4,25 +4,32 @@ Title: Hotel Reservation System
 ---
 classDiagram
     class Client {
-        -String ClientType
+        -String clientType
+        -String clientName
+        -int clientId
     }
 
     Client --|> Manager
     class Manager {
-        +fetchReservationRequest()
+        +getReservationRequest()
     }
 
     Client --|> Customer
     class Customer {
-        +senReservationRequest()
+        +postReservationRequest()
     }
 
-    Manager --* Rooms
     class Rooms {
-        -String roomHotel
+        -String hotelName
         -int roomNumber
         -double roomPrice
         -String roomType
+    }
+
+    class FileHelper {
+        <<<interface>>>
+        +saveToFile()
+        +loadFromFile()
     }
 
     class Main {
