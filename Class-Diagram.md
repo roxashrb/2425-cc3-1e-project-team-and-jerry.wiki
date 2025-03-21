@@ -23,7 +23,7 @@ classDiagram
         -String hotelName
         -int roomNumber
         -double roomPrice
-        -String roomType
+        -boolean roomIsReserved
     }
 
     class FileHelper {
