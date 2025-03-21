@@ -5,12 +5,10 @@ Title: Hotel Reservation System
 classDiagram
     class Client {
         -String ClientType
-        -boolean loginStatus
     }
 
-    Client --|> Hotel
+    Client --|> Manager
     class Hotel {
-        +reserveRoom()
     }
 
     Client --|> Customer
@@ -18,7 +16,7 @@ classDiagram
         +reserveRequest()
     }
 
-    Hotel --* Rooms
+    Manager --* Rooms
     class Rooms {
         -int roomHotelId
         -int roomNumber
@@ -32,6 +30,11 @@ classDiagram
         -String userToken
         +login()
         +logout()
+    }
+
+    class ReservationHelper {
+        <<<interface>>>
+        +reserveRoom()
     }
 
     class Main {
