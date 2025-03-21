@@ -8,33 +8,21 @@ classDiagram
     }
 
     Client --|> Manager
-    class Hotel {
+    class Manager {
+        +fetchReservationRequest()
     }
 
     Client --|> Customer
     class Customer {
-        +reserveRequest()
+        +senReservationRequest()
     }
 
     Manager --* Rooms
     class Rooms {
-        -int roomHotelId
+        -String roomHotel
         -int roomNumber
         -double roomPrice
         -String roomType
-    }
-
-    class LoginHelper {
-        -int userId
-        -String userName
-        -String userToken
-        +login()
-        +logout()
-    }
-
-    class ReservationHelper {
-        <<<interface>>>
-        +reserveRoom()
     }
 
     class Main {
