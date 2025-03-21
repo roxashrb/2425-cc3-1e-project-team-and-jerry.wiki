@@ -6,7 +6,6 @@ classDiagram
     class Client {
         -String clientType
         -String clientName
-        -int clientId
     }
 
     Client --|> Manager
