@@ -15,10 +15,11 @@ classDiagram
 
     Client --|> Customer
     class Customer {
+        -int phoneNumber
         +postReservationRequest()
     }
 
-    class Rooms {
+    class Room {
         -String hotelName
         -int roomNumber
         -double roomPrice
